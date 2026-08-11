@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About AI Future</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0a0f1f;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#00d9ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00d9ff;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(10,15,31,0.7),
+    rgba(10,15,31,0.8)),
+    url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:65px;
+    color:#00d9ff;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:linear-gradient(45deg,#00d9ff,#7b2cff);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Features */
+.features{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.features h2{
+    font-size:42px;
+    margin-bottom:50px;
+    color:#00d9ff;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(0,217,255,0.3);
+}
+
+.card h3{
+    color:#00d9ff;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#d1d5db;
+    line-height:1.7;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#050814;
+    color:#cbd5e1;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">AI Future</div>
+
+    <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About AI</a></li>
+    <li><a href="tools.html">AI Tools</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+    <h1>About Artificial Intelligence</h1>
+
+    <p>
+        Artificial Intelligence is transforming industries by unlocking smarter automation,
+        personalized services, and data-driven innovation across business and everyday life.
+    </p>
+
+    <a href="tools.html" class="btn">See AI Tools</a>
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>Why AI Matters</h2>
+
+<div class="cards">
+
+<div class="card">
+    <h3>Data-Driven Decisions</h3>
+    <p>
+        AI processes massive datasets quickly, enabling companies to make faster,
+        more accurate decisions than traditional methods.
+    </p>
+</div>
+
+<div class="card">
+    <h3>Automation & Efficiency</h3>
+    <p>
+        Routine tasks are automated with smart workflows, freeing human teams to focus on
+        creativity, strategy, and high-value problem solving.
+    </p>
+</div>
+
+<div class="card">
+    <h3>New Digital Experiences</h3>
+    <p>
+        From virtual agents to intelligent design tools, AI creates engaging experiences
+        that adapt to user needs and preferences.
+    </p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+    © 2026 AI Future World | All Rights Reserved
+</footer>
+
+</body>
+</html>

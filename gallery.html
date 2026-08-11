@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0a0f1f;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#00d9ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00d9ff;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#00d9ff;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:20px;
+    color:#d1d5db;
+}
+
+/* Gallery */
+
+.gallery{
+    width:90%;
+    margin:auto;
+    padding:50px 0;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.gallery-item{
+    overflow:hidden;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    transition:.4s;
+}
+
+.gallery-item img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    display:block;
+    transition:.5s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.08);
+}
+
+.gallery-item h3{
+    padding:15px;
+    color:#00d9ff;
+}
+
+.gallery-item p{
+    padding:0 15px 20px;
+    color:#d1d5db;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#050814;
+    color:#cbd5e1;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">AI Future</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About AI</a></li>
+<li><a href="tools.html">AI Tools</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>AI Image Gallery</h1>
+
+<p>
+Explore futuristic Artificial Intelligence images,
+robotics, machine learning and digital innovation.
+</p>
+
+</section>
+
+<section class="gallery">
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80">
+<h3>Artificial Intelligence</h3>
+<p>Modern AI technology transforming the future.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80">
+<h3>Cyber Security</h3>
+<p>AI-powered cybersecurity and digital protection.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80">
+<h3>Machine Learning</h3>
+<p>Smart systems learning from data.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80">
+<h3>Future Technology</h3>
+<p>Innovation powered by Artificial Intelligence.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80">
+<h3>Robotics</h3>
+<p>Advanced robots working with AI.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=900&q=80">
+<h3>Digital Future</h3>
+<p>Technology shaping tomorrow's world.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 AI Future World | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
